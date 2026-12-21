@@ -33,9 +33,9 @@ Kích thước task: XS = 1 file, S = 1–2 file, M = 3–5 file.
 **Mô tả:** Workflow `ci.yml` chạy trên mỗi push và PR: cài uv, `make lint`, `make test`. Có cache uv.
 
 **Acceptance criteria:**
-- [ ] Repo GitHub public đã tạo, nhánh `main` đã push
-- [ ] CI chạy trên push và PR, xanh, thời gian < 5 phút
-- [ ] Badge CI hiển thị trong `README.md`
+- [x] Repo GitHub public đã tạo, nhánh `main` đã push
+- [x] CI chạy trên push và PR, xanh, thời gian < 5 phút
+- [x] Badge CI hiển thị trong `README.md`
 
 **Verification:** Tab Actions trên GitHub có run xanh. Mở một PR thử có lỗi lint → CI phải đỏ.
 
