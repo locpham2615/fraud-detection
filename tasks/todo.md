@@ -19,9 +19,9 @@ Kích thước task: XS = 1 file, S = 1–2 file, M = 3–5 file.
 **Mô tả:** Dựng khung dự án Python 3.11 bằng uv. Cấu hình ruff, mypy, pytest, Makefile, `.gitignore` và pre-commit (ruff + detect-secrets). Tách extras `train` (torch, transformers) và `serve` (fastapi, onnxruntime) để image serving nhẹ.
 
 **Acceptance criteria:**
-- [ ] `make setup` tạo `.venv` với Python 3.11 và cài pre-commit hook
-- [ ] `make lint` và `make test` chạy xanh (có 1 smoke test import `fraudsms`)
-- [ ] `.gitignore` loại trừ `data/`, `models/`, `mlruns*`, `.env`, `.venv`. Có `.secrets.baseline`
+- [x] `make setup` tạo `.venv` với Python 3.11 và cài pre-commit hook
+- [x] `make lint` và `make test` chạy xanh (có 1 smoke test import `fraudsms`)
+- [x] `.gitignore` loại trừ `data/`, `models/`, `mlruns*`, `.env`, `.venv`. Có `.secrets.baseline`
 
 **Verification:** `make setup && make lint test`. Thử commit một file chứa chuỗi giống AWS key → pre-commit phải chặn.
 

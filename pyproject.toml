@@ -1,0 +1,50 @@
+[project]
+name = "fraudsms"
+version = "0.1.0"
+description = "Vietnamese fraud SMS detection: end-to-end ML system from EDA to monitored deployment"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = []
+
+[project.optional-dependencies]
+# Populated by the tasks that need them (see tasks/todo.md). Kept separate so the
+# serving image never pulls in torch.
+train = []
+serve = []
+
+[dependency-groups]
+dev = [
+    "mypy>=1.13",
+    "pre-commit>=4.0",
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+include = ["*.py", "*.pyi"]  # not Markdown code blocks in spec/docs
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["fraudsms"]
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = ["slow: needs a trained model or GPU; excluded by `make test-fast`"]
+
+[tool.coverage.run]
+source = ["fraudsms"]
+branch = true
