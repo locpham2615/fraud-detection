@@ -60,7 +60,7 @@ Phần dự phòng: tuần 6 có khoảng 1,5 ngày trống. Nếu trễ, cắt 
 
 ### Phase 1: Foundation + dữ liệu (tuần 1)
 - [x] T1: Scaffold repo (uv, ruff, mypy, pytest, Makefile, pre-commit + detect-secrets)
-- [ ] T2: CI skeleton trên GitHub Actions (lint + test). Cần **Ask first**: tạo repo public và push
+- [x] T2: CI skeleton trên GitHub Actions (lint + test). Cần **Ask first**: tạo repo public và push
 - [ ] T3: Nạp CSV và chuẩn hóa văn bản (TDD)
 - [ ] T4: Khử trùng, chia validation, kiểm tra schema (TDD)
 - [ ] T5: DVC stage `prepare` + báo cáo chất lượng dữ liệu
